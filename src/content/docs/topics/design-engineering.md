@@ -3,9 +3,9 @@ title: "デザインエンジニアリング"
 categories: ["AI", "Programming"]
 tags: ["design-engineering"]
 created_at: "2026-11-17"
-updated_at: "2026-11-26"
-sources: ["../sources/technical/2026-03-16-emil-kowalski-skills.md", "../sources/technical/2026-04-27-hallmark.md", "../sources/technical/2026-03-23-modern-web-guidance.md", "../sources/articles/2024-03-24-ndfb89d32b555.md"]
-related: ["../knowledge/design/animation-and-feel-decisions.md", "../knowledge/design/design-corrections-as-rules.md", "../knowledge/design/ai-slop-tells-and-quality-gates.md", "../knowledge/programming/prefer-native-web-platform-features.md", "../knowledge/design/axiomatic-design-independence.md"]
+updated_at: "2026-12-08"
+sources: ["../sources/technical/2026-03-16-emil-kowalski-skills.md", "../sources/technical/2026-04-27-hallmark.md", "../sources/technical/2026-03-23-modern-web-guidance.md", "../sources/articles/2024-03-24-ndfb89d32b555.md", "../sources/social/x/2026-11-29-iconic-logos-and-their-original-designers.md"]
+related: ["../knowledge/design/animation-and-feel-decisions.md", "../knowledge/design/design-corrections-as-rules.md", "../knowledge/design/ai-slop-tells-and-quality-gates.md", "../knowledge/programming/prefer-native-web-platform-features.md", "../knowledge/design/axiomatic-design-independence.md", "../knowledge/design/logo-construction-grid-and-iteration.md", "../knowledge/design/logo-design-archive-sketches-and-history.md"]
 ---
 
 # デザインエンジニアリング
@@ -18,7 +18,9 @@ related: ["../knowledge/design/animation-and-feel-decisions.md", "../knowledge/d
 
 2026-11-26 に、別系統の情報源として、涼介「設計理論の考察（公理的設計：まとめ）」を追加した。これは AI エージェント時代の実践ではなく、Nam P. Suh の公理的設計という古典的な設計理論を扱うものである。「良い設計とは何か」を公理で判定するという発想は、上記3件の「判断の層」のさらに土台にあたる問いであり、系統の違いを明示したうえで本テーマに含める。
 
-更新履歴：2026-11-17 に、情報源3件と Knowledge 4件をもとに初版を作成した。2026-11-26 に、公理的設計の情報源1件と Knowledge 1件を追加した。
+2026-12-08 に、もう1つの別系統の情報源として、@internetpreai の X ポスト「Iconic logos and their original designers（名作ロゴと原デザイナー）」を追加した。これは AI エージェントの実践でも設計理論でもなく、人間のデザイナーによる著名ロゴ16件の作図・スケッチ・没案の画像資料である。「質をどう作るか」という本テーマの問いに対して、判断基準の言語化ではなく、作図（円・グリッドによる定義）、候補の量産と比較、指定と変遷の記録という、形を作る手順そのものの実例を提供する。系統の違いを明示したうえで本テーマに含める。なお、画像からデザイナー名を確認できたのは2件のみであり、帰属の裏付けとしては扱わない。
+
+更新履歴：2026-11-17 に、情報源3件と Knowledge 4件をもとに初版を作成した。2026-11-26 に、公理的設計の情報源1件と Knowledge 1件を追加した。2026-12-08 に、名作ロゴの作図資料の情報源1件と Knowledge 2件を追加した。
 
 ## 2. 基本概念
 
@@ -62,6 +64,8 @@ related: ["../knowledge/design/animation-and-feel-decisions.md", "../knowledge/d
 
 これら3件とは別に、公理的設計の情報源（涼介のまとめ記事）は、エージェントへの知識の配り方ではなく、設計理論そのものを扱う。対象も UI ではなく製造系の製品・プロセス設計が中心であり、位置づけは「判断の層」の前提となる設計観である。3件との共通点は、「何が良い設計か」を言語化し、判定可能にしようとする姿勢にある。
 
+名作ロゴの情報源（@internetpreai のポスト）は、さらに別の位置づけである。言語化された基準ではなく、作図・候補・指定という制作の実物資料であり、3層で言えば「蓄積の層」（判断と過程を残す）の人間側の実例にあたる。エージェントに作らせる時代の知識ではないが、「形の判断は、作図と比較と記録で裏付けられる」という点で、本テーマの前提を実物で示している。
+
 ## 6. 関連するKnowledge
 
 - [アニメーションと質感の判断基準](../knowledge/design/animation-and-feel-decisions.md) — イージング、影、振り付け、ジェスチャ、スマホの作法など、動きと質感の既定値。
@@ -69,6 +73,8 @@ related: ["../knowledge/design/animation-and-feel-decisions.md", "../knowledge/d
 - [AI 生成 UI の slop サインと品質ゲート](../knowledge/design/ai-slop-tells-and-quality-gates.md) — tells の列挙と、Floor／Reflex／Finish の3層ゲート。
 - [Web プラットフォーム標準機能を優先する](../knowledge/programming/prefer-native-web-platform-features.md) — 標準機能の地図と、安全な採用の枠組み。
 - [公理的設計：機能要求の独立を保つ](../knowledge/design/axiomatic-design-independence.md) — FR/DP の写像、独立公理・情報公理、設計行列の3分類（非結合／分離可能／結合）と失敗パターン。別系統の古典的設計理論。
+- [ロゴ作図の進め方：作図グリッドと候補の量産・絞り込み](../knowledge/design/logo-construction-grid-and-iteration.md) — ラフで広げ、並べて比較し、作図で定義するという、形を決める手順の型。
+- [ロゴの記録を残す：製図・没案・変遷のアーカイブ](../knowledge/design/logo-design-archive-sketches-and-history.md) — 製図・没案・指定・変遷を判断の履歴として残す考え方。蓄積の層の、ロゴ制作における実例。
 
 ## 7. 最新の動向
 
@@ -88,4 +94,5 @@ related: ["../knowledge/design/animation-and-feel-decisions.md", "../knowledge/d
 - [Hallmark ― AI 生成らしく見せないデザインスキル](../sources/technical/2026-04-27-hallmark.md) — https://github.com/Nutlope/hallmark
 - [Modern Web Guidance（GoogleChrome/modern-web-guidance）](../sources/technical/2026-03-23-modern-web-guidance.md) — https://github.com/GoogleChrome/modern-web-guidance
 - [設計理論の考察（公理的設計：まとめ）](../sources/articles/2024-03-24-ndfb89d32b555.md) — https://note.com/happy_impala205/n/ndfb89d32b555
-- 更新履歴：2026-11-17 に初版を作成した。2026-11-26 に公理的設計の情報源と Knowledge を追加した。
+- [Iconic logos and their original designers（名作ロゴと原デザイナー）](../sources/social/x/2026-11-29-iconic-logos-and-their-original-designers.md) — https://x.com/internetpreai/status/2127178550755127576
+- 更新履歴：2026-11-17 に初版を作成した。2026-11-26 に公理的設計の情報源と Knowledge を追加した。2026-12-08 に、名作ロゴの作図資料の情報源と Knowledge 2件を追加した。
